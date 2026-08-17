@@ -1,0 +1,475 @@
+[0m00:49:24.719272 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027709B26A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002770A593730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002770A590E80>]}
+
+
+============================== 00:49:24.825743 | e7c093e7-c57e-48fc-89ef-92c820a916c0 ==============================
+[0m00:49:24.825743 [info ] [MainThread]: Running with dbt=1.11.12
+[0m00:49:24.826744 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\jetje\\.dbt', 'invocation_command': 'dbt init', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m00:49:25.068244 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\jetje\.dbt
+[0m00:49:41.538506 [debug] [MainThread]: Starter project path: D:\1_DE_Project\.venv\lib\site-packages\dbt\include\starter_project
+[0m00:49:41.595735 [info ] [MainThread]: 
+Your new dbt project "walmart_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m00:49:41.596735 [info ] [MainThread]: Setting up your profile.
+[0m00:49:50.662913 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m00:49:50.663908 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m00:49:50.664912 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m00:54:27.926689 [info ] [MainThread]: Profile walmart_project written to C:\Users\jetje\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m00:54:27.928698 [debug] [MainThread]: Command `dbt init` succeeded at 00:54:27.928698 after 303.29 seconds
+[0m00:54:27.928698 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027709B26A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002770A731450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002770E4FAC50>]}
+[0m00:54:27.929697 [debug] [MainThread]: Flushing usage events
+[0m00:54:29.489828 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:54:42.739089 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000184D4730D30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000184D6746E60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000184D6746F20>]}
+
+
+============================== 00:54:42.742090 | 1731d9ae-4ad3-4fad-9406-2697d9b1d9cc ==============================
+[0m00:54:42.742090 [info ] [MainThread]: Running with dbt=1.11.12
+[0m00:54:42.743090 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\jetje\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m00:54:42.778011 [info ] [MainThread]: dbt version: 1.11.12
+[0m00:54:42.779011 [info ] [MainThread]: python version: 3.10.20
+[0m00:54:42.780011 [info ] [MainThread]: python path: D:\1_DE_Project\.venv\Scripts\python.exe
+[0m00:54:42.780011 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m00:54:43.569615 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m00:54:43.570615 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m00:54:43.571516 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m00:54:44.240769 [info ] [MainThread]: Using profiles dir at C:\Users\jetje\.dbt
+[0m00:54:44.241753 [info ] [MainThread]: Using profiles.yml file at C:\Users\jetje\.dbt\profiles.yml
+[0m00:54:44.242753 [info ] [MainThread]: Using dbt_project.yml file at D:\1_DE_Project\dbt_project.yml
+[0m00:54:44.242753 [info ] [MainThread]: adapter type: databricks
+[0m00:54:44.243755 [info ] [MainThread]: adapter version: 1.12.2
+[0m00:54:44.244756 [info ] [MainThread]: Configuration:
+[0m00:54:44.244756 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:54:44.245755 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:54:44.246755 [info ] [MainThread]: Required dependencies:
+[0m00:54:44.247756 [debug] [MainThread]: Executing "git --help"
+[0m00:54:44.284755 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:54:44.285754 [debug] [MainThread]: STDERR: "b''"
+[0m00:54:44.285754 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:54:44.286755 [info ] [MainThread]: Connection:
+[0m00:54:44.286755 [info ] [MainThread]:   host: dbc-c33816a8-a714.cloud.databricks.com
+[0m00:54:44.287756 [info ] [MainThread]:   http_path: /sql/1.0/warehouses/d4ed7a39ea6c0ced
+[0m00:54:44.287756 [info ] [MainThread]:   catalog: walmart
+[0m00:54:44.288754 [info ] [MainThread]:   schema: dbt_schema
+[0m00:54:44.289755 [info ] [MainThread]: Registered adapter: databricks=1.12.2
+[0m00:54:44.644960 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=debug) - Creating connection
+[0m00:54:44.645962 [debug] [MainThread]: Acquiring new databricks connection 'debug'
+[0m00:54:45.973516 [info ] [MainThread]: Databricks adapter:   SPOG host (host_type='workspace'): no
+[0m00:54:45.974518 [info ] [MainThread]: Databricks adapter:   workspace_id (from ?o= in http_path): None
+[0m00:54:45.975560 [info ] [MainThread]: Databricks adapter:   databricks-sql-connector version: 4.3.0 (supported)
+[0m00:54:45.976516 [info ] [MainThread]: Databricks adapter:   databricks-sdk version: 0.117.0 (supported)
+[0m00:54:45.976516 [debug] [MainThread]: Using databricks connection "debug"
+[0m00:54:45.976516 [debug] [MainThread]: On debug: select 1 as id
+[0m00:54:45.977516 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:54:50.141485 [debug] [MainThread]: Databricks adapter: Connection(session-id=01f17c95-040b-1f1f-a8c5-7539b3f4b024) - Created
+[0m00:55:00.837050 [debug] [MainThread]: SQL status: OK in 14.860 seconds
+[0m00:55:00.838051 [debug] [MainThread]: Databricks adapter: Cursor(session-id=01f17c95-040b-1f1f-a8c5-7539b3f4b024, command-id=01f17c95-0527-1558-bc3f-1a757469e6cb) - Closing
+[0m00:55:01.239023 [debug] [MainThread]: On debug: Close
+[0m00:55:01.239812 [debug] [MainThread]: Databricks adapter: Connection(session-id=01f17c95-040b-1f1f-a8c5-7539b3f4b024) - Closing
+[0m00:55:01.651668 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m00:55:01.652668 [info ] [MainThread]: [31m1 check failed:[0m
+[0m00:55:01.653672 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\1_DE_Project\dbt_project.yml> not found
+
+[0m00:55:01.654670 [debug] [MainThread]: Command `dbt debug` failed at 00:55:01.654670 after 19.00 seconds
+[0m00:55:01.655670 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000184D4730D30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000184F200AFE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000184D93DFEB0>]}
+[0m00:55:01.655670 [debug] [MainThread]: Flushing usage events
+[0m00:55:02.929494 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:42:41.259433 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AABE6B0950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AABE8F7980>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AABB9CF4A0>]}
+
+
+============================== 23:42:41.263434 | a4005b49-914e-4bed-a077-57407ce56967 ==============================
+[0m23:42:41.263434 [info ] [MainThread]: Running with dbt=1.11.12
+[0m23:42:41.263708 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\jetje\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m23:42:41.305135 [info ] [MainThread]: dbt version: 1.11.12
+[0m23:42:41.306139 [info ] [MainThread]: python version: 3.12.13
+[0m23:42:41.306139 [info ] [MainThread]: python path: D:\1_DE_Project\.venv\Scripts\python.exe
+[0m23:42:41.306139 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m23:42:42.132228 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m23:42:42.133227 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m23:42:42.134227 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m23:42:42.874120 [info ] [MainThread]: Using profiles dir at C:\Users\jetje\.dbt
+[0m23:42:42.875143 [info ] [MainThread]: Using profiles.yml file at C:\Users\jetje\.dbt\profiles.yml
+[0m23:42:42.876122 [info ] [MainThread]: Using dbt_project.yml file at D:\1_DE_Project\dbt_project.yml
+[0m23:42:42.876122 [info ] [MainThread]: adapter type: databricks
+[0m23:42:42.876122 [info ] [MainThread]: adapter version: 1.12.2
+[0m23:42:42.877123 [info ] [MainThread]: Configuration:
+[0m23:42:42.877123 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:42:42.878122 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m23:42:42.878122 [info ] [MainThread]: Required dependencies:
+[0m23:42:42.878122 [debug] [MainThread]: Executing "git --help"
+[0m23:42:42.923558 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:42:42.924137 [debug] [MainThread]: STDERR: "b''"
+[0m23:42:42.924660 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:42:42.925190 [info ] [MainThread]: Connection:
+[0m23:42:42.925190 [info ] [MainThread]:   host: dbc-c33816a8-a714.cloud.databricks.com
+[0m23:42:42.925820 [info ] [MainThread]:   http_path: /sql/1.0/warehouses/d4ed7a39ea6c0ced
+[0m23:42:42.926392 [info ] [MainThread]:   catalog: walmart
+[0m23:42:42.926392 [info ] [MainThread]:   schema: dbt_schema
+[0m23:42:42.926979 [info ] [MainThread]: Registered adapter: databricks=1.12.2
+[0m23:42:43.311709 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=debug) - Creating connection
+[0m23:42:43.311709 [debug] [MainThread]: Acquiring new databricks connection 'debug'
+[0m23:42:44.764503 [info ] [MainThread]: Databricks adapter:   SPOG host (host_type='workspace'): no
+[0m23:42:44.764503 [info ] [MainThread]: Databricks adapter:   workspace_id (from ?o= in http_path): None
+[0m23:42:44.764503 [info ] [MainThread]: Databricks adapter:   databricks-sql-connector version: 4.3.0 (supported)
+[0m23:42:44.765509 [info ] [MainThread]: Databricks adapter:   databricks-sdk version: 0.117.0 (supported)
+[0m23:42:44.765509 [debug] [MainThread]: Using databricks connection "debug"
+[0m23:42:44.765509 [debug] [MainThread]: On debug: select 1 as id
+[0m23:42:44.765509 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:42:47.303766 [error] [MainThread]: databricks-sql-connector adapter: ThriftBackend.attempt_request: Exception: %s
+[0m23:42:47.314058 [error] [MainThread]: Databricks adapter: Connection(session-id=Unknown) - Exception while trying to create connection: Error during request to server: : Invalid access token.. 
+Error properties: attempt=1/30, bounded-retry-delay=None, elapsed-seconds=1.2734577655792236/900.0, error-message=: Invalid access token., http-code=403, method=OpenSession, no-retry-reason=non-retryable error, original-exception=, query-id=None, session-id=None
+[0m23:42:47.314058 [debug] [MainThread]: Databricks adapter: Exception while trying to execute query
+select 1 as id
+: Database Error
+  Error during request to server: : Invalid access token.. 
+[0m23:42:47.315032 [debug] [MainThread]: On debug: No close available on handle
+[0m23:42:47.315680 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m23:42:47.315680 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m23:42:47.316687 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\1_DE_Project\dbt_project.yml> not found
+
+[0m23:42:47.316687 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  Database Error
+    Error during request to server: : Invalid access token.. 
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m23:42:47.317707 [debug] [MainThread]: Command `dbt debug` failed at 23:42:47.317707 after 6.16 seconds
+[0m23:42:47.317707 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AABECC7CE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AAD8510B00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AAD9A19B50>]}
+[0m23:42:47.317707 [debug] [MainThread]: Flushing usage events
+[0m23:42:48.903295 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:59:43.016040 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A8654B230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A8919B860>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A8919B920>]}
+
+
+============================== 23:59:43.020041 | ae9a2488-1727-4ce3-89df-691e8a23e6ef ==============================
+[0m23:59:43.020041 [info ] [MainThread]: Running with dbt=1.11.12
+[0m23:59:43.020041 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\jetje\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m23:59:43.052136 [info ] [MainThread]: dbt version: 1.11.12
+[0m23:59:43.053134 [info ] [MainThread]: python version: 3.12.13
+[0m23:59:43.053134 [info ] [MainThread]: python path: D:\1_DE_Project\.venv\Scripts\python.exe
+[0m23:59:43.054130 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m23:59:43.877081 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m23:59:43.877081 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m23:59:43.877081 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m23:59:44.537778 [info ] [MainThread]: Using profiles dir at C:\Users\jetje\.dbt
+[0m23:59:44.538786 [info ] [MainThread]: Using profiles.yml file at C:\Users\jetje\.dbt\profiles.yml
+[0m23:59:44.538786 [info ] [MainThread]: Using dbt_project.yml file at D:\1_DE_Project\dbt_project.yml
+[0m23:59:44.539692 [info ] [MainThread]: adapter type: databricks
+[0m23:59:44.539692 [info ] [MainThread]: adapter version: 1.12.2
+[0m23:59:44.539692 [info ] [MainThread]: Configuration:
+[0m23:59:44.540703 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:59:44.540703 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m23:59:44.540703 [info ] [MainThread]: Required dependencies:
+[0m23:59:44.540703 [debug] [MainThread]: Executing "git --help"
+[0m23:59:44.571293 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:59:44.571293 [debug] [MainThread]: STDERR: "b''"
+[0m23:59:44.571293 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:59:44.572300 [info ] [MainThread]: Connection:
+[0m23:59:44.572300 [info ] [MainThread]:   host: dbc-c33816a8-a714.cloud.databricks.com
+[0m23:59:44.572300 [info ] [MainThread]:   http_path: /sql/1.0/warehouses/d4ed7a39ea6c0ced
+[0m23:59:44.573300 [info ] [MainThread]:   catalog: walmart
+[0m23:59:44.573300 [info ] [MainThread]:   schema: dbt_schema
+[0m23:59:44.573300 [info ] [MainThread]: Registered adapter: databricks=1.12.2
+[0m23:59:44.899171 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=debug) - Creating connection
+[0m23:59:44.899171 [debug] [MainThread]: Acquiring new databricks connection 'debug'
+[0m23:59:46.346417 [info ] [MainThread]: Databricks adapter:   SPOG host (host_type='workspace'): no
+[0m23:59:46.346417 [info ] [MainThread]: Databricks adapter:   workspace_id (from ?o= in http_path): None
+[0m23:59:46.347418 [info ] [MainThread]: Databricks adapter:   databricks-sql-connector version: 4.3.0 (supported)
+[0m23:59:46.347418 [info ] [MainThread]: Databricks adapter:   databricks-sdk version: 0.117.0 (supported)
+[0m23:59:46.348420 [debug] [MainThread]: Using databricks connection "debug"
+[0m23:59:46.348420 [debug] [MainThread]: On debug: select 1 as id
+[0m23:59:46.348420 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:59:48.865255 [error] [MainThread]: databricks-sql-connector adapter: ThriftBackend.attempt_request: Exception: %s
+[0m23:59:48.874286 [error] [MainThread]: Databricks adapter: Connection(session-id=Unknown) - Exception while trying to create connection: Error during request to server: : Invalid access token.. 
+Error properties: attempt=1/30, bounded-retry-delay=None, elapsed-seconds=1.2429742813110352/900.0, error-message=: Invalid access token., http-code=403, method=OpenSession, no-retry-reason=non-retryable error, original-exception=, query-id=None, session-id=None
+[0m23:59:48.875288 [debug] [MainThread]: Databricks adapter: Exception while trying to execute query
+select 1 as id
+: Database Error
+  Error during request to server: : Invalid access token.. 
+[0m23:59:48.876289 [debug] [MainThread]: On debug: No close available on handle
+[0m23:59:48.876289 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m23:59:48.877288 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m23:59:48.885287 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\1_DE_Project\dbt_project.yml> not found
+
+[0m23:59:48.885287 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  Database Error
+    Error during request to server: : Invalid access token.. 
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m23:59:48.887288 [debug] [MainThread]: Command `dbt debug` failed at 23:59:48.887288 after 5.98 seconds
+[0m23:59:48.887288 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A8981BF80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A8C9241A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A89832540>]}
+[0m23:59:48.888289 [debug] [MainThread]: Flushing usage events
+[0m23:59:50.175046 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:00:32.195899 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DAF65AF4D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DAF96D0560>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DAF6D78560>]}
+
+
+============================== 00:00:32.199538 | 6ecbbd31-d075-468f-b666-9bd37f8263ba ==============================
+[0m00:00:32.199538 [info ] [MainThread]: Running with dbt=1.11.12
+[0m00:00:32.199538 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\jetje\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m00:00:32.222170 [info ] [MainThread]: dbt version: 1.11.12
+[0m00:00:32.222170 [info ] [MainThread]: python version: 3.12.13
+[0m00:00:32.223171 [info ] [MainThread]: python path: D:\1_DE_Project\.venv\Scripts\python.exe
+[0m00:00:32.223171 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m00:00:33.054504 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m00:00:33.055503 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m00:00:33.055503 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m00:00:33.682495 [info ] [MainThread]: Using profiles dir at C:\Users\jetje\.dbt
+[0m00:00:33.682495 [info ] [MainThread]: Using profiles.yml file at C:\Users\jetje\.dbt\profiles.yml
+[0m00:00:33.683398 [info ] [MainThread]: Using dbt_project.yml file at D:\1_DE_Project\dbt_project.yml
+[0m00:00:33.683398 [info ] [MainThread]: adapter type: databricks
+[0m00:00:33.683398 [info ] [MainThread]: adapter version: 1.12.2
+[0m00:00:33.684400 [info ] [MainThread]: Configuration:
+[0m00:00:33.684400 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:00:33.684400 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:00:33.685397 [info ] [MainThread]: Required dependencies:
+[0m00:00:33.685397 [debug] [MainThread]: Executing "git --help"
+[0m00:00:33.715121 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:00:33.715121 [debug] [MainThread]: STDERR: "b''"
+[0m00:00:33.716122 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:00:33.716122 [info ] [MainThread]: Connection:
+[0m00:00:33.716122 [info ] [MainThread]:   host: dbc-c33816a8-a714.cloud.databricks.com
+[0m00:00:33.716122 [info ] [MainThread]:   http_path: /sql/1.0/warehouses/d4ed7a39ea6c0ced
+[0m00:00:33.717122 [info ] [MainThread]:   catalog: walmart
+[0m00:00:33.717122 [info ] [MainThread]:   schema: dbt_schema
+[0m00:00:33.717122 [info ] [MainThread]: Registered adapter: databricks=1.12.2
+[0m00:00:34.065257 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=debug) - Creating connection
+[0m00:00:34.065257 [debug] [MainThread]: Acquiring new databricks connection 'debug'
+[0m00:00:35.300752 [info ] [MainThread]: Databricks adapter:   SPOG host (host_type='workspace'): no
+[0m00:00:35.300752 [info ] [MainThread]: Databricks adapter:   workspace_id (from ?o= in http_path): None
+[0m00:00:35.300752 [info ] [MainThread]: Databricks adapter:   databricks-sql-connector version: 4.3.0 (supported)
+[0m00:00:35.301754 [info ] [MainThread]: Databricks adapter:   databricks-sdk version: 0.117.0 (supported)
+[0m00:00:35.301754 [debug] [MainThread]: Using databricks connection "debug"
+[0m00:00:35.301754 [debug] [MainThread]: On debug: select 1 as id
+[0m00:00:35.301754 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:00:37.861047 [error] [MainThread]: databricks-sql-connector adapter: ThriftBackend.attempt_request: Exception: %s
+[0m00:00:37.870178 [error] [MainThread]: Databricks adapter: Connection(session-id=Unknown) - Exception while trying to create connection: Error during request to server: : Invalid access token.. 
+Error properties: attempt=1/30, bounded-retry-delay=None, elapsed-seconds=1.3050096035003662/900.0, error-message=: Invalid access token., http-code=403, method=OpenSession, no-retry-reason=non-retryable error, original-exception=, query-id=None, session-id=None
+[0m00:00:37.871081 [debug] [MainThread]: Databricks adapter: Exception while trying to execute query
+select 1 as id
+: Database Error
+  Error during request to server: : Invalid access token.. 
+[0m00:00:37.871081 [debug] [MainThread]: On debug: No close available on handle
+[0m00:00:37.871081 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m00:00:37.872376 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m00:00:37.873077 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\1_DE_Project\dbt_project.yml> not found
+
+[0m00:00:37.873077 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  Database Error
+    Error during request to server: : Invalid access token.. 
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m00:00:37.875079 [debug] [MainThread]: Command `dbt debug` failed at 00:00:37.875079 after 5.76 seconds
+[0m00:00:37.875079 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DAF6D78560>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DAFF48A000>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DAFF209730>]}
+[0m00:00:37.876080 [debug] [MainThread]: Flushing usage events
+[0m00:00:38.975056 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:00:48.406127 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D42D1B050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D456310D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D459ED820>]}
+
+
+============================== 00:00:48.410129 | 06533568-87e5-487f-aac1-a66b553bbd4d ==============================
+[0m00:00:48.410129 [info ] [MainThread]: Running with dbt=1.11.12
+[0m00:00:48.411143 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\jetje\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt run', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m00:00:48.411143 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\1_DE_Project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m00:00:48.412117 [debug] [MainThread]: Command `dbt run` failed at 00:00:48.412117 after 0.09 seconds
+[0m00:00:48.412117 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D436F7320>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D4604ACF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D4604BD70>]}
+[0m00:00:48.413136 [debug] [MainThread]: Flushing usage events
+[0m00:00:49.534604 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:02:13.892049 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024AE7D2B020>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024AEA9DB230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024AEA9DBE60>]}
+
+
+============================== 00:02:13.896052 | a663be7e-21b1-4439-90ea-6720d22125bc ==============================
+[0m00:02:13.896052 [info ] [MainThread]: Running with dbt=1.11.12
+[0m00:02:13.897051 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\jetje\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m00:02:13.927066 [info ] [MainThread]: dbt version: 1.11.12
+[0m00:02:13.927066 [info ] [MainThread]: python version: 3.12.13
+[0m00:02:13.928065 [info ] [MainThread]: python path: D:\1_DE_Project\.venv\Scripts\python.exe
+[0m00:02:13.929066 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m00:02:14.807977 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m00:02:14.808978 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m00:02:14.808978 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m00:02:15.501674 [info ] [MainThread]: Using profiles dir at C:\Users\jetje\.dbt
+[0m00:02:15.502192 [info ] [MainThread]: Using profiles.yml file at C:\Users\jetje\.dbt\profiles.yml
+[0m00:02:15.502813 [info ] [MainThread]: Using dbt_project.yml file at D:\1_DE_Project\dbt_project.yml
+[0m00:02:15.502813 [info ] [MainThread]: adapter type: databricks
+[0m00:02:15.503378 [info ] [MainThread]: adapter version: 1.12.2
+[0m00:02:15.503893 [info ] [MainThread]: Configuration:
+[0m00:02:15.504412 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:02:15.504412 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:02:15.504935 [info ] [MainThread]: Required dependencies:
+[0m00:02:15.504935 [debug] [MainThread]: Executing "git --help"
+[0m00:02:15.536706 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:02:15.537707 [debug] [MainThread]: STDERR: "b''"
+[0m00:02:15.537707 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:02:15.538708 [info ] [MainThread]: Connection:
+[0m00:02:15.538708 [info ] [MainThread]:   host: dbc-c33816a8-a714.cloud.databricks.com
+[0m00:02:15.538708 [info ] [MainThread]:   http_path: /sql/1.0/warehouses/d4ed7a39ea6c0ced
+[0m00:02:15.538708 [info ] [MainThread]:   catalog: walmart
+[0m00:02:15.539879 [info ] [MainThread]:   schema: dbt_schema
+[0m00:02:15.539879 [info ] [MainThread]: Registered adapter: databricks=1.12.2
+[0m00:02:15.905338 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=debug) - Creating connection
+[0m00:02:15.906338 [debug] [MainThread]: Acquiring new databricks connection 'debug'
+[0m00:02:17.218107 [info ] [MainThread]: Databricks adapter:   SPOG host (host_type='workspace'): no
+[0m00:02:17.219048 [info ] [MainThread]: Databricks adapter:   workspace_id (from ?o= in http_path): None
+[0m00:02:17.219048 [info ] [MainThread]: Databricks adapter:   databricks-sql-connector version: 4.3.0 (supported)
+[0m00:02:17.219048 [info ] [MainThread]: Databricks adapter:   databricks-sdk version: 0.117.0 (supported)
+[0m00:02:17.220000 [debug] [MainThread]: Using databricks connection "debug"
+[0m00:02:17.220000 [debug] [MainThread]: On debug: select 1 as id
+[0m00:02:17.220000 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:02:19.775597 [error] [MainThread]: databricks-sql-connector adapter: ThriftBackend.attempt_request: Exception: %s
+[0m00:02:19.784594 [error] [MainThread]: Databricks adapter: Connection(session-id=Unknown) - Exception while trying to create connection: Error during request to server: : Invalid access token.. 
+Error properties: attempt=1/30, bounded-retry-delay=None, elapsed-seconds=1.338430643081665/900.0, error-message=: Invalid access token., http-code=403, method=OpenSession, no-retry-reason=non-retryable error, original-exception=, query-id=None, session-id=None
+[0m00:02:19.785598 [debug] [MainThread]: Databricks adapter: Exception while trying to execute query
+select 1 as id
+: Database Error
+  Error during request to server: : Invalid access token.. 
+[0m00:02:19.786597 [debug] [MainThread]: On debug: No close available on handle
+[0m00:02:19.786597 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m00:02:19.786597 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m00:02:19.786597 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\1_DE_Project\dbt_project.yml> not found
+
+[0m00:02:19.787596 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  Database Error
+    Error during request to server: : Invalid access token.. 
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m00:02:19.788622 [debug] [MainThread]: Command `dbt debug` failed at 00:02:19.787596 after 5.99 seconds
+[0m00:02:19.788622 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024AEA300560>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024AEB0120C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024AEDDA9EB0>]}
+[0m00:02:19.788622 [debug] [MainThread]: Flushing usage events
+[0m00:02:20.942531 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:42:09.421370 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D53B52450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D55E4B7A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D55E4B830>]}
+
+
+============================== 00:42:09.425378 | 7bc24c8f-642b-47bd-9f48-10e837bffd5d ==============================
+[0m00:42:09.425378 [info ] [MainThread]: Running with dbt=1.11.12
+[0m00:42:09.425378 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\jetje\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m00:42:09.450368 [info ] [MainThread]: dbt version: 1.11.12
+[0m00:42:09.450368 [info ] [MainThread]: python version: 3.12.13
+[0m00:42:09.451354 [info ] [MainThread]: python path: D:\1_DE_Project\.venv\Scripts\python.exe
+[0m00:42:09.451354 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m00:42:10.278582 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m00:42:10.278582 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m00:42:10.278582 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m00:42:10.928999 [info ] [MainThread]: Using profiles dir at C:\Users\jetje\.dbt
+[0m00:42:10.929550 [info ] [MainThread]: Using profiles.yml file at C:\Users\jetje\.dbt\profiles.yml
+[0m00:42:10.929550 [info ] [MainThread]: Using dbt_project.yml file at D:\1_DE_Project\dbt_project.yml
+[0m00:42:10.930567 [info ] [MainThread]: adapter type: databricks
+[0m00:42:10.930567 [info ] [MainThread]: adapter version: 1.12.2
+[0m00:42:10.930567 [info ] [MainThread]: Configuration:
+[0m00:42:10.931601 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:42:10.931601 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:42:10.931601 [info ] [MainThread]: Required dependencies:
+[0m00:42:10.932568 [debug] [MainThread]: Executing "git --help"
+[0m00:42:10.962569 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:42:10.963587 [debug] [MainThread]: STDERR: "b''"
+[0m00:42:10.963587 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:42:10.963587 [info ] [MainThread]: Connection:
+[0m00:42:10.964571 [info ] [MainThread]:   host: dbc-c33816a8-a714.cloud.databricks.com
+[0m00:42:10.964571 [info ] [MainThread]:   http_path: /sql/1.0/warehouses/d4ed7a39ea6c0ced
+[0m00:42:10.964571 [info ] [MainThread]:   catalog: walmart
+[0m00:42:10.964571 [info ] [MainThread]:   schema: dbt_schema
+[0m00:42:10.965570 [info ] [MainThread]: Registered adapter: databricks=1.12.2
+[0m00:42:11.339752 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=debug) - Creating connection
+[0m00:42:11.339752 [debug] [MainThread]: Acquiring new databricks connection 'debug'
+[0m00:42:12.716676 [info ] [MainThread]: Databricks adapter:   SPOG host (host_type='workspace'): no
+[0m00:42:12.716676 [info ] [MainThread]: Databricks adapter:   workspace_id (from ?o= in http_path): None
+[0m00:42:12.716676 [info ] [MainThread]: Databricks adapter:   databricks-sql-connector version: 4.3.0 (supported)
+[0m00:42:12.717630 [info ] [MainThread]: Databricks adapter:   databricks-sdk version: 0.117.0 (supported)
+[0m00:42:12.717630 [debug] [MainThread]: Using databricks connection "debug"
+[0m00:42:12.717630 [debug] [MainThread]: On debug: select 1 as id
+[0m00:42:12.717630 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:42:15.283989 [error] [MainThread]: databricks-sql-connector adapter: ThriftBackend.attempt_request: Exception: %s
+[0m00:42:15.292986 [error] [MainThread]: Databricks adapter: Connection(session-id=Unknown) - Exception while trying to create connection: Error during request to server: : Invalid access token.. 
+Error properties: attempt=1/30, bounded-retry-delay=None, elapsed-seconds=1.3261022567749023/900.0, error-message=: Invalid access token., http-code=403, method=OpenSession, no-retry-reason=non-retryable error, original-exception=, query-id=None, session-id=None
+[0m00:42:15.292986 [debug] [MainThread]: Databricks adapter: Exception while trying to execute query
+select 1 as id
+: Database Error
+  Error during request to server: : Invalid access token.. 
+[0m00:42:15.293986 [debug] [MainThread]: On debug: No close available on handle
+[0m00:42:15.293986 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m00:42:15.296985 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m00:42:15.297985 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\1_DE_Project\dbt_project.yml> not found
+
+[0m00:42:15.297985 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  Database Error
+    Error during request to server: : Invalid access token.. 
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m00:42:15.299985 [debug] [MainThread]: Command `dbt debug` failed at 00:42:15.299985 after 5.97 seconds
+[0m00:42:15.300987 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D55187050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D72436F00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D7239CF80>]}
+[0m00:42:15.300987 [debug] [MainThread]: Flushing usage events
+[0m00:42:16.553118 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:45:04.098167 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001287FC40740>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012802610740>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012802611A90>]}
+
+
+============================== 22:45:04.108249 | 9f7ecaf9-3540-44b6-88f6-7baaf7ecf5ae ==============================
+[0m22:45:04.108249 [info ] [MainThread]: Running with dbt=1.11.12
+[0m22:45:04.109249 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\jetje\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m22:45:04.109249 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\1_DE_Project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m22:45:04.110249 [debug] [MainThread]: Command `dbt run` failed at 22:45:04.110249 after 0.12 seconds
+[0m22:45:04.110249 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000128001D35F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001287F00CC80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001287F00F4D0>]}
+[0m22:45:04.111250 [debug] [MainThread]: Flushing usage events
+[0m22:45:05.620027 [debug] [MainThread]: An error was encountered while trying to flush usage events
